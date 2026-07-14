@@ -1,4 +1,7 @@
 # Hospital-Dashboard
+<img width="1042" height="522" alt="image" src="https://github.com/user-attachments/assets/0a40802e-78ab-4192-82d9-c898e141690e" />
+
+
 This dashboard is to provide a centralized view of hospital performance by tracking patient visits, departmental revenue, financial metrics, and operational efficiency.
 **Project Overview**
 This project showcases a Hospital Executive Dashboard built in Microsoft Excel to monitor hospital operations, financial performance, and patient trends. The dashboard is designed to help hospital administrators and stakeholders make informed, data-driven decisions through interactive visualizations and key performance indicators (KPIs).
@@ -39,7 +42,4 @@ KPI Reporting
 Interactive Dashboard Design
 Business Reporting
 Data Visualization
-
-Dashboard Preview
-<img width="1042" height="522" alt="image" src="https://github.com/user-attachments/assets/0a40802e-78ab-4192-82d9-c898e141690e" />
 
